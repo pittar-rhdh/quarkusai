@@ -1,0 +1,10 @@
+site_name: quarkusai
+site_description: A cool quarkus app with AI
+repo_url: 
+
+plugins:
+  - techdocs-core
+
+# Note for content editors, edit only the section below
+nav:
+  - quarkusai Documentation: index.md
